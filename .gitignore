@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.agents/
+temp_empty/
+.active_conversation
+ai_daily_report.md
